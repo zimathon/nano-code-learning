@@ -1,0 +1,34 @@
+{
+  "name": "nano-code-learning",
+  "version": "0.1.0",
+  "description": "書籍『作って学ぶAIエージェント』(技術評論社, laiso 著) の学習用リポジトリ。TypeScript で Nano Code 風の coding agent をゼロから実装していく。",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest"
+  },
+  "keywords": [
+    "ai-agent",
+    "llm",
+    "typescript",
+    "learning",
+    "nano-code"
+  ],
+  "author": "zimathon",
+  "license": "MIT",
+  "packageManager": "pnpm@10.28.1",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.98.0",
+    "openai": "^6.39.0"
+  }
+}

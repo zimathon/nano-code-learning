@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Test/Coverage
+coverage/
+.nyc_output/
+
+# tsx / build cache
+.cache/
+*.tsbuildinfo
